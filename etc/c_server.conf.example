@@ -1,0 +1,14 @@
+# c_server configuration
+#
+# Installed to /etc/c_server/c_server.conf by `make install` (only if that
+# file doesn't already exist, so a reinstall never clobbers local edits).
+# `key = value` pairs; '#' starts a comment; blank lines are ignored.
+
+port = 6969
+backlog = 10
+cache_max_entries = 64
+
+document_root = /srv/c_server/www
+error_root = /usr/local/share/c_server/errors
+
+log_file = /var/log/c_server/access.log
